@@ -1,4 +1,4 @@
-﻿name: Build Release & VirusTotal Scan (macOS)
+name: Build Release & VirusTotal Scan (macOS)
 
 permissions:
   contents: write
@@ -57,7 +57,7 @@ jobs:
           zip -j IpFilterConsole-${{ matrix.runtime }}.zip publish/${{ matrix.runtime }}/IpFilterConsole
 
       - name: Upload release assets
-        uses: softprops/action-gh-release@v1
+        uses: softprops/action-gh-release@v2
         with:
           files: |
             ./IpFilterConsole-${{ matrix.runtime }}.zip
