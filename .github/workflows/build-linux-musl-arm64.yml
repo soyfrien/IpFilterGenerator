@@ -1,4 +1,4 @@
-﻿name: Build Release & VirusTotal Scan (Linux musl Arm64)
+name: Build Release & VirusTotal Scan (Linux musl Arm64)
 
 permissions:
   contents: write
@@ -19,7 +19,7 @@ jobs:
 
     steps:
       - name: Checkout code
-        uses: actions/checkout@v4
+        uses: actions/checkout@v6
         with:
             ref: main
             fetch-depth: 0
@@ -132,7 +132,7 @@ jobs:
             sed -i "/build-linux-musl-arm64.yml).*|.*|/c\\| [![Build Release & VirusTotal Scan (${{ matrix.runtime }})](https://github.com/soyfrien/IpFilterGenerator/actions/workflows/build-linux-musl-arm64.yml/badge.svg)](https://github.com/soyfrien/IpFilterGenerator/actions/workflows/build-linux-musl-arm64.yml) | [Scan Result](${VT_LINK}) | [Download](${DL_LINK}) |" /var/tmp/README.md.tmp
 
       - name: Checkout code
-        uses: actions/checkout@v4
+        uses: actions/checkout@v6
         with:
             ref: main
             fetch-depth: 0
