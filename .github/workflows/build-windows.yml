@@ -1,4 +1,4 @@
-﻿name: Build Release & VirusTotal Scan (Windows)
+name: Build Release & VirusTotal Scan (Windows)
 
 permissions:
   contents: write
@@ -92,7 +92,7 @@ jobs:
 
       - name: VirusTotal Scan
         id: vt_linux
-        uses: crazy-max/ghaction-virustotal@v4
+        uses: crazy-max/ghaction-virustotal@v5
         with:
             vt_api_key: ${{ secrets.VT_API_KEY }}
             update_release_body: true
